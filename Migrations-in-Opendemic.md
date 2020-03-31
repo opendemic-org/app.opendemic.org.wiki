@@ -11,4 +11,4 @@ We will adopt a versioning system of two digits. The first one will represent a 
 
 Just create a new file in the migration folder, follow the template of the other migrations and apply the correct version number and give a suitable name representing the logical function of the migration. Then run 
 
-`db upgrade`
+`flask db upgrade`
