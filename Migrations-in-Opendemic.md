@@ -13,6 +13,14 @@ add the sql code into the upgrade section (we do not support downgrading).
 
 ## How to run a migration
 
+Set the env variables based on where you want to run the migration. As an example: 
+
+`export FLASK_APP=opendemic`
+`export FLASK_ENV=development`
+`export LOCAL=1`
+
+and then run:
+
 `alembic upgrade head`
 
 ## How to list ordered migrations 
